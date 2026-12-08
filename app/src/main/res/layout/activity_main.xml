@@ -16,13 +16,13 @@
             android:id="@+id/btnBack"
             android:layout_width="44dp"
             android:layout_height="match_parent"
-            android:text="<" />
+            android:text="&lt;" />
 
         <Button
             android:id="@+id/btnForward"
             android:layout_width="44dp"
             android:layout_height="match_parent"
-            android:text=">" />
+            android:text="&gt;" />
 
         <EditText
             android:id="@+id/urlInput"
